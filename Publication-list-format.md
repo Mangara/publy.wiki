@@ -14,8 +14,7 @@ Global Publy-specific information is encoded in the form of HTML-like tags. Publ
 
 Author tags make it easier to add the same author to multiple entries, avoiding inconsistently or misspelled names. They also let you add other information, like a website, for each author. A simple author tag looks like this:
 
-```
-#!XML
+```xml
 <author short="me" name="Verdonschot, Sander">
 ```
 
@@ -31,15 +30,13 @@ And two optional fields:
 
 A full example looks like this:
 
-```
-#!XML
+```xml
 <author short="padawan" name="Wan, Pada" url="http://uni.versity.edu/~pada/" group="student">
 ```
 
 Authors can be inserted into publication information by writing the defined shorthand between matching double angle brackets: `<<` and `>>`. For example, a journal article written by the two authors above could be specified as follows.
 
-```
-#!TeX
+```latex
 @article{article1,
   ...
   author={<<padawan>> and <<me>>},
@@ -54,8 +51,7 @@ These author abbreviations can only be used in the `author` and `editor` fields 
 
 Abbreviation tags make it easier to write the same stuff over and over. They look like this:
 
-```
-#!XML
+```xml
 <abbr short="proc" full="Proceedings of the">
 ```
 
@@ -66,8 +62,7 @@ With two required fields:
 
 Abbreviations are invoked in the same way as author tags, by placing the shorthand between a pair of double angle brackets: ``<<proc>>``. The difference is that abbreviations can be used in any field of an entry, and they are processed first. This means that abbreviations can contain author links, as in the following example, but not the other way around.
 
-```
-#!XML
+```xml
 <author short="me" name="Verdonschot, Sander">
 <author short="padawan" name="Wan, Pada" url="http://uni.versity.edu/~pada/" group="student">
 
