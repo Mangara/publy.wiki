@@ -1,4 +1,4 @@
-* [How does Publy render LaTeX equations?](#markdown-header-how-does-publy-render-latex-equations)
+* [How does Publy render LaTeX equations?](#how-does-publy-render-latex-equations)
 
 If your question is not listed, please ask the mailing list: [publy-list@googlegroups.com](mailto:publy-list@googlegroups.com).
 
