@@ -8,8 +8,7 @@ This page describes the standard BibTeX format, which can be used as input for P
 
 Each entry corresponds to one publication. An entry is formatted as follows:
 
-```
-#!TeX
+```latex
 @type{name,
   field1={value1},
   field2={value2},
