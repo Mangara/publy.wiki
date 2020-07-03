@@ -1,5 +1,3 @@
-# Publy Publication List Format #
-
 For Publy, a publication list is a plain text file very similar to a [BibTeX file](Bibtex file format). In fact, almost all BibTeX files will work with Publy without any modification, but Publy supports some features that plain BibTeX does not. This page describes the differences between Publy's format and the [standard BibTeX format](Bibtex file format).
 
 The first and most useful difference is that Publy adds support for [*tags*](#markdown-header-tags) that contain information specifically for Publy. Other than that, there are some [new or modified entries and fields](#markdown-header-changes-to-entries-and-fields).
