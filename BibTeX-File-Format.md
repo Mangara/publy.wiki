@@ -1,6 +1,6 @@
-A BibTeX file contains a number of publication [*entries*](#markdown-header-entries), each of which has several [*fields*](#markdown-header-fields) containing the information for that entry. Any text outside of entries is ignored.
+A BibTeX file contains a number of publication [*entries*](#entries), each of which has several [*fields*](#fields) containing the information for that entry. Any text outside of entries is ignored.
 
-This page describes the standard BibTeX format, which can be used as input for Publy with [a few small differences](Publication list format#markdown-header-changes-to-entries-and-fields). The lists on this page are taken directly from BibTeXing, by Oren Patashnik.
+This page describes the standard BibTeX format, which can be used as input for Publy with [[a few small differences|Publy-Publication-List-Format#changes-to-entries-and-fields]]. The lists on this page are taken directly from BibTeXing, by Oren Patashnik.
 
 ## Entries ##
 
@@ -14,13 +14,13 @@ Each entry corresponds to one publication. An entry is formatted as follows:
 }
 ```
 
-Each entry must start on a new line starting with an `@`. This is followed by the [entry type](#markdown-header-entry-types) and an opening brace `{`. From there, the entry may span as many lines as needed. The first word after the opening brace is the entry's name or identifier, which must be unique. Following that are the entry's [fields](#markdown-header-fields), which hold the information of this publication.
+Each entry must start on a new line starting with an `@`. This is followed by the [entry type](#entry-types) and an opening brace `{`. From there, the entry may span as many lines as needed. The first word after the opening brace is the entry's name or identifier, which must be unique. Following that are the entry's [fields](#fields), which hold the information of this publication.
 
 ### Entry types ###
 
 Entry types correspond to different kinds of publications, such as a masters thesis, a journal article, or a paper in conference proceedings. Publy supports all standard BibTeX entry types. Each type has certain fields that are required and others that are optional. If an entry is missing a required field, Publy will issue an error for that entry and not process it further. Any field that is not optional or required is ignored.
 
-The full list of supported types with their required and optional fields follows. An [overview of all the fields](#markdown-header-fields) can be found below.
+The full list of supported types with their required and optional fields follows. An [overview of all the fields](#fields) can be found below.
 
 * **article** - An article from a journal or magazine.
 Required fields: `author`, `title`, `journal`, `year`.
