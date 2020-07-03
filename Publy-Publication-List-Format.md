@@ -1,11 +1,11 @@
-For Publy, a publication list is a plain text file very similar to a [BibTeX file](Bibtex file format). In fact, almost all BibTeX files will work with Publy without any modification, but Publy supports some features that plain BibTeX does not. This page describes the differences between Publy's format and the [standard BibTeX format](Bibtex file format).
+For Publy, a publication list is a plain text file very similar to a BibTeX file. In fact, almost all BibTeX files will work with Publy without any modification, but Publy supports some features that plain BibTeX does not. This page describes the differences between Publy's format and the [[standard BibTeX format|BibTeX-File-Format]].
 
-The first and most useful difference is that Publy adds support for [*tags*](#markdown-header-tags) that contain information specifically for Publy. Other than that, there are some [new or modified entries and fields](#markdown-header-changes-to-entries-and-fields).
+The first and most useful difference is that Publy adds support for [*tags*](#tags) that contain information specifically for Publy. Other than that, there are some [new or modified entries and fields](#changes-to-entries-and-fields).
 
 
 ## Tags ##
 
-Global Publy-specific information is encoded in the form of HTML-like tags. Publy currently uses two different tags: [author](#markdown-header-author-tags) and [abbreviation](#markdown-header-abbreviation-tags) tags. Use of these tags is completely optional, but they make it much easier to maintain consistency in large publication lists.
+Global Publy-specific information is encoded in the form of HTML-like tags. Publy currently uses two different tags: [author](#author-tags) and [abbreviation](#abbreviation-tags) tags. Use of these tags is completely optional, but they make it much easier to maintain consistency in large publication lists.
 
 
 ### Author tags ###
