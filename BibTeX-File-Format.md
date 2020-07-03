@@ -1,5 +1,3 @@
-# BibTeX File Format #
-
 A BibTeX file contains a number of publication [*entries*](#markdown-header-entries), each of which has several [*fields*](#markdown-header-fields) containing the information for that entry. Any text outside of entries is ignored.
 
 This page describes the standard BibTeX format, which can be used as input for Publy with [a few small differences](Publication list format#markdown-header-changes-to-entries-and-fields). The lists on this page are taken directly from BibTeXing, by Oren Patashnik.
